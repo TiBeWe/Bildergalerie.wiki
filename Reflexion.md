@@ -1,4 +1,4 @@
-# Statusbericht: 06.09.2024
+# 06.09.2024
 
 ## Was habe ich gemacht:
 - Die Landing Page erstellt
