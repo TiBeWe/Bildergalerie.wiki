@@ -9,3 +9,13 @@
 
 ## Wie geht's weiter:
 - Die anderen Seiten erstellen
+
+# 13.09.2024
+
+## Abwesend wegen OL
+
+# 20.09.2024
+
+## Abwesend wegen Orientierungstag Militär
+
+
