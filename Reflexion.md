@@ -18,4 +18,18 @@
 
 ## Abwesend wegen Orientierungstag Militär
 
+# 27.09.2024
 
+## Was habe ich gemacht:
+- Landing Page verlinkung hinzugefügt
+- Galerie Grundstruktur erstellt
+- Video Grundstruktur erstellt.
+
+## Wo gab es Probleme:
+- Ich habe pnpm benützt, aber mein Projekt war eigentlich mit npm. Deswegen musste ich die node modules löschen und mit pnpm i das Projekt nochmals bauen. Dannach hat alles Tip Top funktioniert.
+
+## Wie geht's weiter:
+- Die anderen Seiten erstellen
+- Design verbesseren
+- Animationen machen
+- Mehr Videos
