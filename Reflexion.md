@@ -49,10 +49,10 @@
 # 25.10.2024
 
 ## Was habe ich gemacht:
-- 
+- Auf Vercel Deployed um zu schauen ob die Bilde rkorrekt hochgeladen wurden.
 
 ## Wo gab es Probleme:
-- 
+- Github verschieden merges
 
 ## Wie geht's weiter:
-- 
+- Siehe To-Do Scrum
