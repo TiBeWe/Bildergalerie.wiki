@@ -33,3 +33,26 @@
 - Design verbesseren
 - Animationen machen
 - Mehr Videos
+
+# 04.10.2024
+
+## ÜK Cloud Computing
+
+# 11.10.2024
+
+## Ferien
+
+# 18.10.2024
+
+## Ferien
+
+# 25.10.2024
+
+## Was habe ich gemacht:
+- 
+
+## Wo gab es Probleme:
+- 
+
+## Wie geht's weiter:
+- 
