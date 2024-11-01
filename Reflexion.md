@@ -60,10 +60,10 @@
 # 01.11.2024
 
 ## Was habe ich gemacht:
-- 
+- Ein python Skript, welches alle meine Bilder von 1, max Anzahl umbenenn zu 1,2,3,4 usw.
 
 ## Wo gab es Probleme:
-- 
+- Ich musste sehr viele Dinge installieren und es gab viele Errors, aber ich konnte sie schliesslich lösen.
 
 ## Wie geht's weiter:
-- 
+- Das gleiche mit den Videos
