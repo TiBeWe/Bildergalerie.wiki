@@ -56,3 +56,14 @@
 
 ## Wie geht's weiter:
 - Siehe To-Do Scrum
+
+# 01.11.2024
+
+## Was habe ich gemacht:
+- 
+
+## Wo gab es Probleme:
+- 
+
+## Wie geht's weiter:
+- 
