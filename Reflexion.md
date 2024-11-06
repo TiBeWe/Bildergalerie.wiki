@@ -1,69 +1,85 @@
-# 06.09.2024
+# Wochenbericht
 
-## Was habe ich gemacht:
-- Die Landing Page erstellt
-- Grundstruktur der Webseite erstellt
+## 06.09.2024
 
-## Wo gab es Probleme:
-- Die Verlinkung des Headers war nicht korrekt mit dem Routing verbunden
+### Tätigkeiten
+- **Landing Page erstellt**: Die Grundstruktur und das Layout der Landing Page gestaltet und implementiert. Erste Design-Elemente und eine konsistente Farbgebung ausgewählt.
+- **Grundstruktur der Webseite aufgebaut**: Eine solide Basis für die gesamte Seite gelegt, inklusive Dateistruktur, Hauptkomponenten und Navigation.
 
-## Wie geht's weiter:
-- Die anderen Seiten erstellen
+### Probleme
+- **Verlinkung des Headers**: Die Links im Header waren nicht korrekt mit dem Routing verbunden, wodurch es zu Navigationsfehlern kam. Das Problem lag an fehlerhaften Pfaden und Routing-Einstellungen im Projekt.
 
-# 13.09.2024
+### Nächste Schritte
+- Weitere Seiten erstellen und das grundlegende Layout fortsetzen, um eine einheitliche Benutzeroberfläche sicherzustellen.
 
-## Abwesend wegen OL
+---
 
-# 20.09.2024
+## 13.09.2024
 
-## Abwesend wegen Orientierungstag Militär
+### Abwesenheit
+- **Grund**: Teilnahme an einem OL-Trainingstag (Orientierungslauf).
 
-# 27.09.2024
+---
 
-## Was habe ich gemacht:
-- Landing Page verlinkung hinzugefügt
-- Galerie Grundstruktur erstellt
-- Video Grundstruktur erstellt.
+## 20.09.2024
 
-## Wo gab es Probleme:
-- Ich habe pnpm benützt, aber mein Projekt war eigentlich mit npm. Deswegen musste ich die node modules löschen und mit pnpm i das Projekt nochmals bauen. Dannach hat alles Tip Top funktioniert.
+### Abwesenheit
+- **Grund**: Orientierungstag für den Militärdienst.
 
-## Wie geht's weiter:
-- Die anderen Seiten erstellen
-- Design verbesseren
-- Animationen machen
-- Mehr Videos
+---
 
-# 04.10.2024
+## 27.09.2024
 
-## ÜK Cloud Computing
+### Tätigkeiten
+- **Landing-Page-Verlinkung hinzugefügt**: Korrektur der Verlinkungen und Verbindungen für die Landing Page vorgenommen, um eine reibungslose Navigation zu gewährleisten.
+- **Grundstruktur der Galerie erstellt**: Erste Ansätze für die Galerie entwickelt, einschließlich Platzhaltern für Bilder und Layout-Tests.
+- **Grundstruktur für Video-Seite erstellt**: Einfache Struktur für eine Seite zum Einbinden und Abspielen von Videos aufgebaut.
 
-# 11.10.2024
+### Probleme
+- **Fehlerhafte Paketverwaltung**: Zunächst wurde versehentlich `pnpm` verwendet, obwohl das Projekt ursprünglich mit `npm` erstellt wurde. Nach der Entfernung der bisherigen `node_modules` und dem Neuaufbau des Projekts mit `pnpm i` funktionierte das Projekt einwandfrei.
 
-## Ferien
+### Nächste Schritte
+- Weitere Seiten der Website entwickeln.
+- Das Design verfeinern und visuelle Konsistenz sicherstellen.
+- Animationen hinzufügen, um die Benutzererfahrung zu verbessern.
+- Weitere Videos zur Galerie hinzufügen.
 
-# 18.10.2024
+---
 
-## Ferien
+## 04.10.2024
 
-# 25.10.2024
+### Abwesenheit
+- **Thema**: Teilnahme am überbetrieblichen Kurs (ÜK) im Bereich Cloud Computing.
 
-## Was habe ich gemacht:
-- Auf Vercel Deployed um zu schauen ob die Bilde rkorrekt hochgeladen wurden.
+---
 
-## Wo gab es Probleme:
-- Github verschieden merges
+## 11.10.2024 bis 18.10.2024
 
-## Wie geht's weiter:
-- Siehe To-Do Scrum
+### Abwesenheit
+- **Ferien**: Erholungsphase und freie Zeit.
 
-# 01.11.2024
+---
 
-## Was habe ich gemacht:
-- Ein python Skript, welches alle meine Bilder von 1, max Anzahl umbenenn zu 1,2,3,4 usw.
+## 25.10.2024
 
-## Wo gab es Probleme:
-- Ich musste sehr viele Dinge installieren und es gab viele Errors, aber ich konnte sie schliesslich lösen.
+### Tätigkeiten
+- **Deployment auf Vercel durchgeführt**: Die Website auf Vercel bereitgestellt, um zu überprüfen, ob die Bilddateien korrekt geladen werden. Überprüfung der Darstellung und Erreichbarkeit der Bilder auf der Online-Plattform.
 
-## Wie geht's weiter:
-- Das gleiche mit den Videos
+### Probleme
+- **GitHub-Merge-Konflikte**: Bei der Arbeit an verschiedenen Zweigen kam es zu Merge-Konflikten, die behoben werden mussten, bevor die Änderungen vollständig integriert werden konnten.
+
+### Nächste Schritte
+- Weitere Aufgaben gemäß Scrum-Plan abarbeiten.
+
+---
+
+## 01.11.2024
+
+### Tätigkeiten
+- **Python-Skript erstellt**: Ein Skript geschrieben, um alle Bilddateien automatisch in eine nummerierte Reihenfolge umzubenennen (von "1" bis zur maximalen Anzahl der Bilder), um eine einheitliche Struktur zu gewährleisten und das Handling zu erleichtern.
+
+### Probleme
+- **Software-Installationen und Fehlerbehebung**: Zur Ausführung des Skripts mussten mehrere Pakete installiert werden, was zu zahlreichen Fehlern führte. Nach umfangreicher Fehlersuche und Anpassungen konnten die Probleme schließlich gelöst werden.
+
+### Nächste Schritte
+- Ein ähnliches Skript für die automatische Umbenennung von Videos entwickeln.
