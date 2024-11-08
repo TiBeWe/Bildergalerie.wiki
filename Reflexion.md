@@ -83,3 +83,19 @@
 
 ### Nächste Schritte
 - Ein ähnliches Skript für die automatische Umbenennung von Videos entwickeln.
+
+## 08.11.2024
+
+### Tätigkeiten
+- **Videos hinzugefügt**: Neue Videos zur Website hinzugefügt und erfolgreich eingebunden.
+- **Webseite responsive gemacht**: Die Benutzeroberfläche auf mobilen Geräten und verschiedenen Bildschirmgrößen optimiert, um eine bessere Benutzererfahrung zu gewährleisten.
+- **Bilder anders angezeigt**: Die Darstellung der Bilder auf der Webseite angepasst, um eine ansprechendere und funktionale Galerieansicht zu erreichen.
+
+### Probleme
+- **Responsive Design Herausforderungen**: Einige Elemente der Seite waren an mobilen Geräten nicht korrekt ausgerichtet. Nach weiteren Anpassungen in den CSS-Stilen wurde das Design für alle Bildschirmgrößen optimiert.
+  
+### Nächste Schritte
+- Weitere Tests auf verschiedenen Geräten durchführen, um die mobile Ansicht weiter zu optimieren.
+- Weitere Inhalte und Videos auf die Seite einfügen.
+- Performance der Seite auf mobilen Geräten überprüfen und ggf. optimieren.
+
