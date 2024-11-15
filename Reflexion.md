@@ -99,3 +99,30 @@
 - Weitere Inhalte und Videos auf die Seite einfügen.
 - Performance der Seite auf mobilen Geräten überprüfen und ggf. optimieren.
 
+## 15.11.2006
+
+### Tätigkeiten
+- **Anpassungen an `index.html` vorgenommen**:  
+  - Den Titel der Webseite geändert, um die genaue Funktion der Seite widerzuspiegeln.
+  - Das Favicon angepasst, jetzt ein Spanien-Flaggen-Emoji als Symbol oben in der Tab-Leiste angezeigt.
+  - Die Meta-Beschreibung in `index.html` angepasst, um die Zielsetzung der Webseite klarer darzustellen.
+- **Fehlerbehebung in der Video-Komponente**:  
+  - Anpassungen an der Video-Komponente vorgenommen, um sicherzustellen, dass die Videos ohne Verzögerung und Fehlermeldungen korrekt geladen werden.
+  - Beim Wechsel der Videos wurden temporäre Fehler mit dem "Video nicht unterstützt"-Problem behoben, indem die Video-Elemente korrekt referenziert und neu geladen werden.
+  - Die Video-Komponente so optimiert, dass sie ohne Ladefehler direkt zum nächsten Video wechselt.
+- **Ladezustände optimiert**:  
+  - Einen Ladeindikator entfernt, der beim Wechseln der Videos kurz erschien. Stattdessen wird das Video direkt gewechselt, ohne dass eine Nachricht angezeigt wird, um die Benutzererfahrung zu verbessern.
+
+### Probleme
+- **Video-Komponente nicht korrekt geladen**:  
+  Bei jedem Wechsel des Videos erschien ein Fehler ("Kein unterstütztes Video-Format gefunden"), was auf fehlerhafte Referenzen und verzögerte Video-Initialisierungen hinwies. Nach der Anpassung der Video-Komponente und der Vermeidung von Zustand-Änderungen wurde dieses Problem behoben.
+- **Fehlende Ladeanzeige**:  
+  Zu Beginn des Wechsels zwischen Videos wurde eine Ladeanzeige angezeigt, die den Benutzer irritiert hat. Diese Anzeige wurde entfernt und das Verhalten des Videos so optimiert, dass keine unnötigen Ladehinweise angezeigt werden.
+
+### Nächste Schritte
+- **Testen der Änderungen**:  
+  Die neuen Funktionen, vor allem die Video-Komponente und das Favicon, auf verschiedenen Geräten testen, um sicherzustellen, dass alles wie erwartet funktioniert.
+- **Fehlerfreie Implementierung der weiteren Videos**:  
+  Die Video-Komponente weiter verbessern und sicherstellen, dass beim Hinzufügen weiterer Videos keine Fehler auftreten.
+- **Performance-Optimierung**:  
+  Weitere Optimierungen zur Ladegeschwindigkeit der Videos und der allgemeinen Seite vornehmen.
