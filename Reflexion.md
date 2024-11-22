@@ -84,6 +84,8 @@
 ### Nächste Schritte
 - Ein ähnliches Skript für die automatische Umbenennung von Videos entwickeln.
 
+---
+
 ## 08.11.2024
 
 ### Tätigkeiten
@@ -98,6 +100,8 @@
 - Weitere Tests auf verschiedenen Geräten durchführen, um die mobile Ansicht weiter zu optimieren.
 - Weitere Inhalte und Videos auf die Seite einfügen.
 - Performance der Seite auf mobilen Geräten überprüfen und ggf. optimieren.
+
+---
 
 ## 15.11.2006
 
@@ -127,6 +131,8 @@
 - **Performance-Optimierung**:  
   Weitere Optimierungen zur Ladegeschwindigkeit der Videos und der allgemeinen Seite vornehmen.
 
+---
+
 ## 22.11.2006
 
 ### Tätigkeiten
@@ -147,8 +153,6 @@
 - **Fehlerbehebung bei rotierenden Animationen**:  
   Rotierende Animationen, die initial nicht funktionierten, wurden überprüft und durch Anpassungen in der CSS- und Tailwind-Konfiguration aktiviert.
 
----
-
 ### Probleme
 
 #### JSX-Syntax und SVG-Attribute:
@@ -162,8 +166,6 @@
 #### Installation von Framer Motion:
 - **Konflikte mit Abhängigkeiten**:  
   Während der Installation von Framer Motion traten Abhängigkeitsprobleme auf. Diese wurden durch Löschen der `node_modules` und eine erneute Installation mit `pnpm` gelöst.
-
----
 
 ### Nächste Schritte
 
