@@ -126,3 +126,50 @@
   Die Video-Komponente weiter verbessern und sicherstellen, dass beim Hinzufügen weiterer Videos keine Fehler auftreten.
 - **Performance-Optimierung**:  
   Weitere Optimierungen zur Ladegeschwindigkeit der Videos und der allgemeinen Seite vornehmen.
+
+## 22.11.2006
+
+### Tätigkeiten
+
+#### Erstellung und Integration von Animationen
+- **Grundlegende Animation-Komponente erstellt**:  
+  Eine neue Komponente für Animationen (`Animations.js`) wurde implementiert. Die Struktur beinhaltet Platzhalter für mehrere Animationen, die mit CSS, HTML5 oder Framer Motion realisiert werden können. Erste Elemente wie ein rotierender Kreis und ein Farbverlaufs-Hintergrund wurden integriert.
+- **Gradienten-Hintergrundanimation hinzugefügt**:  
+  Mithilfe von Tailwind CSS wurde eine Animation für einen sich bewegenden Farbverlauf (`gradientMove`) erstellt. Diese wurde erfolgreich getestet und in die Webseite eingebunden.
+- **Framer Motion Animation integriert**:  
+  Eine einfache Animation, die die Spanien-Flagge thematisch aufgreift, wurde mit Framer Motion implementiert. Das Ergebnis ist eine sanfte Bewegung, bei der die Flagge leicht rotiert und skaliert, um eine lebendige Interaktivität zu schaffen.
+
+#### Verbesserungen an der Animations-Logik
+- **Optimierung der Dateistruktur**:  
+  Die Animationen wurden in einer dedizierten Datei organisiert, um die Übersichtlichkeit des Projekts zu gewährleisten. Tailwind-Erweiterungen wurden direkt in der `tailwind.config.js` ergänzt, um Wiederverwendbarkeit zu ermöglichen.
+- **Behebung von JSX-Syntax-Fehlern**:  
+  Ein Problem mit einem fehlerhaften `xmlns:xlink` Attribut in der SVG-Datei führte zu einem Build-Fehler. Dieses wurde entfernt, da es in React nicht unterstützt wird. Nach der Anpassung konnte die Animation erfolgreich gerendert werden.
+- **Fehlerbehebung bei rotierenden Animationen**:  
+  Rotierende Animationen, die initial nicht funktionierten, wurden überprüft und durch Anpassungen in der CSS- und Tailwind-Konfiguration aktiviert.
+
+---
+
+### Probleme
+
+#### JSX-Syntax und SVG-Attribute:
+- **Namespace-Fehler**:  
+  Das `xmlns:xlink` Attribut in der SVG-Datei verursachte einen Build-Fehler, da JSX keine Namespace-Tags unterstützt. Der Fehler wurde behoben, indem das Attribut entfernt und die SVG angepasst wurde.
+
+#### Animationslogik:
+- **Rotierende Animationen funktionierten nicht**:  
+  Trotz korrekt implementierter Keyframes wurde eine rotierende Animation nicht ausgeführt. Das Problem wurde durch die Überprüfung der Tailwind-Konfiguration und die Neudefinition der Keyframes gelöst.
+
+#### Installation von Framer Motion:
+- **Konflikte mit Abhängigkeiten**:  
+  Während der Installation von Framer Motion traten Abhängigkeitsprobleme auf. Diese wurden durch Löschen der `node_modules` und eine erneute Installation mit `pnpm` gelöst.
+
+---
+
+### Nächste Schritte
+
+- **Erweiterung der Animationen**:  
+  Weitere Framer Motion Animationen erstellen, z. B. eine Flamenco-tanzende Figur oder eine sich drehende Paella-Schale, um die spanische Thematik weiter zu betonen.
+- **Testen auf mobilen Geräten**:  
+  Die Performance der Animationen auf mobilen Geräten und in verschiedenen Browsern prüfen.
+- **Komplexere Animationen planen**:  
+  Integration von HTML5-Canvas oder SVG-Animationen für interaktivere Inhalte.
