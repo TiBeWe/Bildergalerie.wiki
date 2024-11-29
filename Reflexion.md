@@ -175,3 +175,49 @@
   Die Performance der Animationen auf mobilen Geräten und in verschiedenen Browsern prüfen.
 - **Komplexere Animationen planen**:  
   Integration von HTML5-Canvas oder SVG-Animationen für interaktivere Inhalte.
+
+---
+
+## 29.11.2006
+
+### Tätigkeiten
+
+#### Pre-Loader und Landing-Page-Anpassungen
+- **Pre-Loader implementiert**:  
+  Einen Pre-Loader zur Webseite hinzugefügt, um den Ladeprozess der Seite visuell darzustellen. Dies hilft, die Ladezeit zu überbrücken und die Benutzererfahrung zu verbessern. Die Animation des Pre-Loaders wurde mit CSS und Framer Motion realisiert, um eine sanfte Überblendung vom Pre-Loader zur Hauptseite zu gewährleisten.
+  
+- **Landing-Page Design-Feinabstimmungen**:  
+  Weiter an der Landing-Page gearbeitet, speziell an der Darstellung der Begrüßungsworte. Die Worte wie "Hello", "Bonjour", "Ciao" wurden in einem dynamischen Halbkreis angeordnet. Die Animation wurde mit Framer Motion umgesetzt, um eine sanfte Bewegung der Texte zu erzielen. Die Wörter bewegen sich in einem sanften Bogen, der sich von unten nach oben erstreckt, um den Besuchern eine interaktive Begrüßung zu bieten.
+
+- **Animationen und Benutzererfahrung**:  
+  Weitere Animationen wurden auf der Startseite eingeführt, darunter ein sanfter Fade-in-Effekt für die Begrüßung und ein leichtes Wackeln der Wörter, um die Benutzererfahrung zu verbessern. Der Effekt wurde mit der `motion.div` von Framer Motion realisiert, wodurch das Verhalten der Animationen nach dem Laden der Seite optimiert wurde.
+
+#### Fehlerbehebung
+- **Problem mit der Animation der Begrüßungsworte**:  
+  Zunächst gab es ein Problem, bei dem die Begrüßungsworte nicht richtig auf dem Bildschirm erschienen und teilweise abgeschnitten waren. Dieses Problem trat aufgrund eines falschen Skalierungsfaktors auf, der beim Rendern der Wörter durch die Animation verwendet wurde. Nachdem die Skalierung in der CSS-Datei angepasst wurde, funktionierte die Animation wie erwartet.
+
+- **Pre-Loader-Anzeige**:  
+  Der Pre-Loader wurde nicht richtig angezeigt, wenn die Seite sehr schnell geladen wurde. Das Problem trat auf, weil der Pre-Loader in einem Container lag, der direkt nach dem Laden der Seite entfernt wurde. Um dies zu beheben, wurde ein Zustand zur Steuerung der Sichtbarkeit des Pre-Loaders hinzugefügt, sodass dieser auch bei schnellen Ladezeiten angezeigt wird.
+
+### Probleme
+
+- **Performance-Probleme mit der Animation**:  
+  Bei der Animation der Begrüßungsworte gab es Leistungsprobleme, wenn die Seite auf älteren Geräten oder bei schwächerer Internetverbindung geladen wurde. Die Worte flogen mit einer höheren Geschwindigkeit als erwartet und verschwanden teilweise außerhalb des sichtbaren Bereichs. Die Geschwindigkeit der Animationen wurde optimiert, indem eine Verzögerung und eine sanftere Übergangszeit eingestellt wurden, um diese Probleme zu beheben.
+
+- **Pre-Loader visuelle Verzögerung**:  
+  Der Pre-Loader hat auf bestimmten Geräten oder bei langsamen Ladegeschwindigkeiten einen sichtbaren Delay gezeigt, bevor er verschwand. Dieses Problem wurde durch Anpassungen in der CSS und das Hinzufügen eines kleinen Übergangs in der `motion.div`-Animation behoben.
+
+### Nächste Schritte
+
+- **Optimierung der Ladegeschwindigkeit**:  
+  Weitere Optimierungen an den Ladezeiten der Seite vornehmen, speziell den Übergang zwischen dem Pre-Loader und der Landing-Page, um sicherzustellen, dass der Pre-Loader auch bei langsameren Verbindungen korrekt und ohne Verzögerung angezeigt wird.
+  
+- **Weitere Animationen hinzufügen**:  
+  Weitere interaktive Animationen zur Startseite hinzufügen, wie z.B. ein leichtes Zoomen der Begrüßungsworte beim Hover, um das visuelle Erlebnis zu verbessern.
+
+- **Testen auf verschiedenen Geräten**:  
+  Um sicherzustellen, dass die Animationen auf verschiedenen Geräten und Bildschirmgrößen gut funktionieren, wird die Seite auf unterschiedlichen mobilen Geräten und Desktops getestet. Insbesondere die Performance auf älteren Geräten muss weiter verbessert werden.
+  
+- **Testen der Animationen in verschiedenen Browsern**:  
+  Da es zu Inkompatibilitäten bei einigen Animationen in älteren Browsern kam, wird die Funktionalität in verschiedenen Browsern getestet, um sicherzustellen, dass alle Animationen plattformübergreifend gut laufen.
+
