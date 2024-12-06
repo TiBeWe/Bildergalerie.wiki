@@ -255,4 +255,4 @@
 - **Weitere Anpassungen an der Bildnavigation**:  
   - Die Bildwechsel-Buttons weiter verfeinern, um eine bessere Benutzererfahrung zu gewährleisten, insbesondere auf mobilen Geräten. Es könnte hilfreich sein, auch die Animationen und Übergänge zu verbessern, um die Navigation zwischen den Bildern flüssiger zu gestalten.
 
-
+---
