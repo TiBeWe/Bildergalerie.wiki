@@ -223,8 +223,6 @@
 
 ---
 
-# Wochenbericht
-
 ## 06.12.2024
 
 ### Tätigkeiten
