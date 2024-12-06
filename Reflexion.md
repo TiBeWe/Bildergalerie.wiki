@@ -221,3 +221,40 @@
 - **Testen der Animationen in verschiedenen Browsern**:  
   Da es zu Inkompatibilitäten bei einigen Animationen in älteren Browsern kam, wird die Funktionalität in verschiedenen Browsern getestet, um sicherzustellen, dass alle Animationen plattformübergreifend gut laufen.
 
+---
+
+# Wochenbericht
+
+## 06.12.2024
+
+### Tätigkeiten
+- **Arbeiten mit Bildern und responsivem Design**:  
+  - Heute lag der Fokus auf der Implementierung von Bildern mit abgerundeten Ecken, um das Design der Galerie und der Landing-Page zu verbessern. Dabei wurden sowohl große Bilder als auch Thumbnails angepasst. Die Bilder wurden mithilfe von `object-contain` eingebunden, um ihre Größe zu bewahren und das Seitenverhältnis nicht zu verzerren. Zusätzlich wurde die `rounded-lg`-Klasse verwendet, um abgerundete Ecken zu erzielen, ohne die Bildgröße zu beeinflussen.  
+  - Anpassen der Bildgrößen und Container im responsiven Layout, damit die Bilder auf unterschiedlichen Bildschirmgrößen und Auflösungen korrekt angezeigt werden. Hierbei wurde sichergestellt, dass die Bilder auf mobilen Geräten gut sichtbar sind und die Ladezeiten minimiert werden.
+
+- **Anpassung der Navigation und Bildwechsel**:  
+  - Für das responsive Design wurden Buttons für die Navigation zwischen den Bildern hinzugefügt, sodass der Benutzer zwischen den Bildern vor- und zurückspringen kann. Dies wurde sowohl für Desktops als auch für mobile Geräte optimiert.  
+
+### Probleme
+- **Bildgrößen und Layout-Anpassung**:  
+  - Beim Hinzufügen der abgerundeten Ecken stieß ich auf das Problem, dass die Bilder in manchen Fällen unsauber angezeigt wurden, da die Größe der Container und die Bildskalierung nicht optimal aufeinander abgestimmt waren. Einige Bilder waren auf kleinen Geräten zu groß, was zu Layout-Problemen führte.  
+  - Die Verwendung von `object-contain` war hilfreich, da sie das Seitenverhältnis bewahrt, aber in Kombination mit abgerundeten Ecken und verschiedenen Bildschirmgrößen mussten zusätzliche CSS-Anpassungen vorgenommen werden, um sicherzustellen, dass die Bilder immer optimal in den Container passen.
+
+- **Responsivität auf verschiedenen Geräten**:  
+  - Es gab Probleme mit der Darstellung der Bilder und deren Anordnung auf kleineren Bildschirmen, besonders bei Thumbnails. Sie wurden nicht immer richtig nebeneinander angezeigt und überlappten teilweise. Dies lag an ungenauen Werten für die Grid-Konfiguration und an einer unzureichenden Anpassung der Bildgrößen für mobile Geräte. Eine detaillierte Anpassung der `max-width`-Werte und der Grid-Layouts hat dieses Problem jedoch behoben.  
+  - Beim Testen auf mobilen Geräten war das Bild bei kleinerer Bildschirmgröße oft zu groß oder zu klein, was ebenfalls eine Anpassung der `max-height` und der `object-fit`-Eigenschaften erforderte.
+
+### Nächste Schritte
+- **Optimierung der Bildgrößen**:  
+  - Weitere Tests durchführen, um sicherzustellen, dass die Bilder in allen Bildschirmgrößen und Auflösungen korrekt dargestellt werden. Insbesondere sollen `max-width` und `max-height` weiterhin flexibel angepasst werden, um die Bilder auf mobilen Geräten und Desktops gleichermaßen gut darzustellen.
+  
+- **Fehlerbehebung bei der Thumbnails-Anordnung**:  
+  - Die Darstellung der Thumbnails auf mobilen Geräten weiter optimieren, um sicherzustellen, dass sie in einem ansprechenden Layout angezeigt werden, ohne dass sie sich überlappen oder unscharf wirken.
+
+- **Testen auf weiteren Geräten**:  
+  - Weitere Tests auf verschiedenen Geräten und Browsern durchführen, um sicherzustellen, dass die responsiven Anpassungen auch auf älteren Geräten und in weniger gängigen Browsern gut funktionieren.
+
+- **Weitere Anpassungen an der Bildnavigation**:  
+  - Die Bildwechsel-Buttons weiter verfeinern, um eine bessere Benutzererfahrung zu gewährleisten, insbesondere auf mobilen Geräten. Es könnte hilfreich sein, auch die Animationen und Übergänge zu verbessern, um die Navigation zwischen den Bildern flüssiger zu gestalten.
+
+
