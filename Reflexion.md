@@ -133,7 +133,7 @@
 
 ---
 
-## 📂 22.11.2006
+## 📂 22.11.2024
 
 ### 🔨 Tätigkeiten
 - **Erstellung und Integration von Animationen**: 🎨  
@@ -163,7 +163,7 @@
 
 ---
 
-## 📂 29.11.2006
+## 📂 29.11.2024
 
 ### 🔨 Tätigkeiten
 - **Pre-Loader und Landing-Page-Anpassungen**: ⏳  
