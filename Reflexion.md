@@ -1,44 +1,44 @@
-# Wochenbericht
+# 📅 Wochenbericht
 
-## 06.09.2024
+## 📂 06.09.2024
 
-### Tätigkeiten
-- **Landing Page erstellt**: Die Grundstruktur und das Layout der Landing Page gestaltet und implementiert. Erste Design-Elemente und eine konsistente Farbgebung ausgewählt.
-- **Grundstruktur der Webseite aufgebaut**: Eine solide Basis für die gesamte Seite gelegt, inklusive Dateistruktur, Hauptkomponenten und Navigation.
+### 🔨 Tätigkeiten
+- **Landing Page erstellt**: 🖥️ Die Grundstruktur und das Layout der Landing Page gestaltet und implementiert. Erste Design-Elemente und eine konsistente Farbgebung ausgewählt.
+- **Grundstruktur der Webseite aufgebaut**: 🗰 Eine solide Basis für die gesamte Seite gelegt, inklusive Dateistruktur, Hauptkomponenten und Navigation.
 
-### Probleme
-- **Verlinkung des Headers**: Die Links im Header waren nicht korrekt mit dem Routing verbunden, wodurch es zu Navigationsfehlern kam. Das Problem lag an fehlerhaften Pfaden und Routing-Einstellungen im Projekt.
+### ⚠️ Probleme
+- **Verlinkung des Headers**: 🔗 Die Links im Header waren nicht korrekt mit dem Routing verbunden, wodurch es zu Navigationsfehlern kam. Das Problem lag an fehlerhaften Pfaden und Routing-Einstellungen im Projekt.
 
-### Nächste Schritte
-- Weitere Seiten erstellen und das grundlegende Layout fortsetzen, um eine einheitliche Benutzeroberfläche sicherzustellen.
+### 🏆 Nächste Schritte
+- 📃 Weitere Seiten erstellen und das grundlegende Layout fortsetzen, um eine einheitliche Benutzeroberfläche sicherzustellen.
 
 ---
 
-## 13.09.2024
+## 📂 13.09.2024
 
-### Abwesenheit
+### 👯‍♂️ Abwesenheit
 - **Grund**: Teilnahme an einem OL-Trainingstag (Orientierungslauf).
 
 ---
 
-## 20.09.2024
+## 📂 20.09.2024
 
-### Abwesenheit
+### 👷 Abwesenheit
 - **Grund**: Orientierungstag für den Militärdienst.
 
 ---
 
-## 27.09.2024
+## 📂 27.09.2024
 
-### Tätigkeiten
-- **Landing-Page-Verlinkung hinzugefügt**: Korrektur der Verlinkungen und Verbindungen für die Landing Page vorgenommen, um eine reibungslose Navigation zu gewährleisten.
-- **Grundstruktur der Galerie erstellt**: Erste Ansätze für die Galerie entwickelt, einschließlich Platzhaltern für Bilder und Layout-Tests.
-- **Grundstruktur für Video-Seite erstellt**: Einfache Struktur für eine Seite zum Einbinden und Abspielen von Videos aufgebaut.
+### 🔨 Tätigkeiten
+- **Landing-Page-Verlinkung hinzugefügt**: 🔗 Korrektur der Verlinkungen und Verbindungen für die Landing Page vorgenommen, um eine reibungslose Navigation zu gewährleisten.
+- **Grundstruktur der Galerie erstellt**: 🖼️ Erste Ansätze für die Galerie entwickelt, einschließlich Platzhaltern für Bilder und Layout-Tests.
+- **Grundstruktur für Video-Seite erstellt**: 📹 Einfache Struktur für eine Seite zum Einbinden und Abspielen von Videos aufgebaut.
 
-### Probleme
-- **Fehlerhafte Paketverwaltung**: Zunächst wurde versehentlich `pnpm` verwendet, obwohl das Projekt ursprünglich mit `npm` erstellt wurde. Nach der Entfernung der bisherigen `node_modules` und dem Neuaufbau des Projekts mit `pnpm i` funktionierte das Projekt einwandfrei.
+### ⚠️ Probleme
+- **Fehlerhafte Paketverwaltung**: 📦 Zunächst wurde versehentlich `pnpm` verwendet, obwohl das Projekt ursprünglich mit `npm` erstellt wurde. Nach der Entfernung der bisherigen `node_modules` und dem Neuaufbau des Projekts mit `pnpm i` funktionierte das Projekt einwandfrei.
 
-### Nächste Schritte
+### 🏆 Nächste Schritte
 - Weitere Seiten der Website entwickeln.
 - Das Design verfeinern und visuelle Konsistenz sicherstellen.
 - Animationen hinzufügen, um die Benutzererfahrung zu verbessern.
@@ -46,213 +46,175 @@
 
 ---
 
-## 04.10.2024
+## 📂 04.10.2024
 
-### Abwesenheit
+### 📚 Abwesenheit
 - **Thema**: Teilnahme am überbetrieblichen Kurs (ÜK) im Bereich Cloud Computing.
 
 ---
 
-## 11.10.2024 bis 18.10.2024
+## 📂 11.10.2024 bis 18.10.2024
 
-### Abwesenheit
+### 🌴 Abwesenheit
 - **Ferien**: Erholungsphase und freie Zeit.
 
 ---
 
-## 25.10.2024
+## 📂 25.10.2024
 
-### Tätigkeiten
-- **Deployment auf Vercel durchgeführt**: Die Website auf Vercel bereitgestellt, um zu überprüfen, ob die Bilddateien korrekt geladen werden. Überprüfung der Darstellung und Erreichbarkeit der Bilder auf der Online-Plattform.
+### 🔨 Tätigkeiten
+- **Deployment auf Vercel durchgeführt**: 🚧 Die Website auf Vercel bereitgestellt, um zu überprüfen, ob die Bilddateien korrekt geladen werden. Überprüfung der Darstellung und Erreichbarkeit der Bilder auf der Online-Plattform.
 
-### Probleme
-- **GitHub-Merge-Konflikte**: Bei der Arbeit an verschiedenen Zweigen kam es zu Merge-Konflikten, die behoben werden mussten, bevor die Änderungen vollständig integriert werden konnten.
+### ⚠️ Probleme
+- **GitHub-Merge-Konflikte**: 🐛 Bei der Arbeit an verschiedenen Zweigen kam es zu Merge-Konflikten, die behoben werden mussten, bevor die Änderungen vollständig integriert werden konnten.
 
-### Nächste Schritte
+### 🏆 Nächste Schritte
 - Weitere Aufgaben gemäß Scrum-Plan abarbeiten.
 
 ---
 
-## 01.11.2024
+## 📂 01.11.2024
 
-### Tätigkeiten
-- **Python-Skript erstellt**: Ein Skript geschrieben, um alle Bilddateien automatisch in eine nummerierte Reihenfolge umzubenennen (von "1" bis zur maximalen Anzahl der Bilder), um eine einheitliche Struktur zu gewährleisten und das Handling zu erleichtern.
+### 🔨 Tätigkeiten
+- **Python-Skript erstellt**: 💻 Ein Skript geschrieben, um alle Bilddateien automatisch in eine nummerierte Reihenfolge umzubenennen (von "1" bis zur maximalen Anzahl der Bilder), um eine einheitliche Struktur zu gewährleisten und das Handling zu erleichtern.
 
-### Probleme
-- **Software-Installationen und Fehlerbehebung**: Zur Ausführung des Skripts mussten mehrere Pakete installiert werden, was zu zahlreichen Fehlern führte. Nach umfangreicher Fehlersuche und Anpassungen konnten die Probleme schließlich gelöst werden.
+### ⚠️ Probleme
+- **Software-Installationen und Fehlerbehebung**: 🛠️ Zur Ausführung des Skripts mussten mehrere Pakete installiert werden, was zu zahlreichen Fehlern führte. Nach umfangreicher Fehlersuche und Anpassungen konnten die Probleme schließlich gelöst werden.
 
-### Nächste Schritte
+### 🏆 Nächste Schritte
 - Ein ähnliches Skript für die automatische Umbenennung von Videos entwickeln.
 
 ---
 
-## 08.11.2024
+## 📂 08.11.2024
 
-### Tätigkeiten
-- **Videos hinzugefügt**: Neue Videos zur Website hinzugefügt und erfolgreich eingebunden.
-- **Webseite responsive gemacht**: Die Benutzeroberfläche auf mobilen Geräten und verschiedenen Bildschirmgrößen optimiert, um eine bessere Benutzererfahrung zu gewährleisten.
-- **Bilder anders angezeigt**: Die Darstellung der Bilder auf der Webseite angepasst, um eine ansprechendere und funktionale Galerieansicht zu erreichen.
+### 🔨 Tätigkeiten
+- **Videos hinzugefügt**: 📹 Neue Videos zur Website hinzugefügt und erfolgreich eingebunden.
+- **Webseite responsive gemacht**: 📲 Die Benutzeroberfläche auf mobilen Geräten und verschiedenen Bildschirmgrößen optimiert, um eine bessere Benutzererfahrung zu gewährleisten.
+- **Bilder anders angezeigt**: 🖼️ Die Darstellung der Bilder auf der Webseite angepasst, um eine ansprechendere und funktionale Galerieansicht zu erreichen.
 
-### Probleme
-- **Responsive Design Herausforderungen**: Einige Elemente der Seite waren an mobilen Geräten nicht korrekt ausgerichtet. Nach weiteren Anpassungen in den CSS-Stilen wurde das Design für alle Bildschirmgrößen optimiert.
-  
-### Nächste Schritte
+### ⚠️ Probleme
+- **Responsive Design Herausforderungen**: 🌐 Einige Elemente der Seite waren an mobilen Geräten nicht korrekt ausgerichtet. Nach weiteren Anpassungen in den CSS-Stilen wurde das Design für alle Bildschirmgrößen optimiert.
+
+### 🏆 Nächste Schritte
 - Weitere Tests auf verschiedenen Geräten durchführen, um die mobile Ansicht weiter zu optimieren.
 - Weitere Inhalte und Videos auf die Seite einfügen.
 - Performance der Seite auf mobilen Geräten überprüfen und ggf. optimieren.
 
 ---
 
-## 15.11.2006
+## 📂 15.11.2024
 
-### Tätigkeiten
-- **Anpassungen an `index.html` vorgenommen**:  
+### 🔨 Tätigkeiten
+- **Anpassungen an `index.html` vorgenommen**:
   - Den Titel der Webseite geändert, um die genaue Funktion der Seite widerzuspiegeln.
   - Das Favicon angepasst, jetzt ein Spanien-Flaggen-Emoji als Symbol oben in der Tab-Leiste angezeigt.
   - Die Meta-Beschreibung in `index.html` angepasst, um die Zielsetzung der Webseite klarer darzustellen.
-- **Fehlerbehebung in der Video-Komponente**:  
+- **Fehlerbehebung in der Video-Komponente**:
   - Anpassungen an der Video-Komponente vorgenommen, um sicherzustellen, dass die Videos ohne Verzögerung und Fehlermeldungen korrekt geladen werden.
   - Beim Wechsel der Videos wurden temporäre Fehler mit dem "Video nicht unterstützt"-Problem behoben, indem die Video-Elemente korrekt referenziert und neu geladen werden.
   - Die Video-Komponente so optimiert, dass sie ohne Ladefehler direkt zum nächsten Video wechselt.
-- **Ladezustände optimiert**:  
+- **Ladezustände optimiert**:
   - Einen Ladeindikator entfernt, der beim Wechseln der Videos kurz erschien. Stattdessen wird das Video direkt gewechselt, ohne dass eine Nachricht angezeigt wird, um die Benutzererfahrung zu verbessern.
 
-### Probleme
-- **Video-Komponente nicht korrekt geladen**:  
+### ⚠️ Probleme
+- **Video-Komponente nicht korrekt geladen**:
   Bei jedem Wechsel des Videos erschien ein Fehler ("Kein unterstütztes Video-Format gefunden"), was auf fehlerhafte Referenzen und verzögerte Video-Initialisierungen hinwies. Nach der Anpassung der Video-Komponente und der Vermeidung von Zustand-Änderungen wurde dieses Problem behoben.
-- **Fehlende Ladeanzeige**:  
+- **Fehlende Ladeanzeige**:
   Zu Beginn des Wechsels zwischen Videos wurde eine Ladeanzeige angezeigt, die den Benutzer irritiert hat. Diese Anzeige wurde entfernt und das Verhalten des Videos so optimiert, dass keine unnötigen Ladehinweise angezeigt werden.
 
-### Nächste Schritte
-- **Testen der Änderungen**:  
+### 🏆 Nächste Schritte
+- **Testen der Änderungen**:
   Die neuen Funktionen, vor allem die Video-Komponente und das Favicon, auf verschiedenen Geräten testen, um sicherzustellen, dass alles wie erwartet funktioniert.
-- **Fehlerfreie Implementierung der weiteren Videos**:  
+- **Fehlerfreie Implementierung der weiteren Videos**:
   Die Video-Komponente weiter verbessern und sicherstellen, dass beim Hinzufügen weiterer Videos keine Fehler auftreten.
-- **Performance-Optimierung**:  
+- **Performance-Optimierung**:
   Weitere Optimierungen zur Ladegeschwindigkeit der Videos und der allgemeinen Seite vornehmen.
 
 ---
 
-## 22.11.2006
+# 📅 Wochenbericht
 
-### Tätigkeiten
+## 📂 22.11.2006
 
-#### Erstellung und Integration von Animationen
-- **Grundlegende Animation-Komponente erstellt**:  
-  Eine neue Komponente für Animationen (`Animations.js`) wurde implementiert. Die Struktur beinhaltet Platzhalter für mehrere Animationen, die mit CSS, HTML5 oder Framer Motion realisiert werden können. Erste Elemente wie ein rotierender Kreis und ein Farbverlaufs-Hintergrund wurden integriert.
-- **Gradienten-Hintergrundanimation hinzugefügt**:  
-  Mithilfe von Tailwind CSS wurde eine Animation für einen sich bewegenden Farbverlauf (`gradientMove`) erstellt. Diese wurde erfolgreich getestet und in die Webseite eingebunden.
-- **Framer Motion Animation integriert**:  
-  Eine einfache Animation, die die Spanien-Flagge thematisch aufgreift, wurde mit Framer Motion implementiert. Das Ergebnis ist eine sanfte Bewegung, bei der die Flagge leicht rotiert und skaliert, um eine lebendige Interaktivität zu schaffen.
+### 🔨 Tätigkeiten
+- **Erstellung und Integration von Animationen**: 🎨  
+  - **Grundlegende Animation-Komponente erstellt**: 🖥️ Eine neue Komponente für Animationen (`Animations.js`) wurde implementiert. Die Struktur beinhaltet Platzhalter für mehrere Animationen, die mit CSS, HTML5 oder Framer Motion realisiert werden können. Erste Elemente wie ein rotierender Kreis und ein Farbverlaufs-Hintergrund wurden integriert.  
+  - **Gradienten-Hintergrundanimation hinzugefügt**: 🌈 Mithilfe von Tailwind CSS wurde eine Animation für einen sich bewegenden Farbverlauf (`gradientMove`) erstellt. Diese wurde erfolgreich getestet und in die Webseite eingebunden.  
+  - **Framer Motion Animation integriert**: 💨 Eine einfache Animation, die die Spanien-Flagge thematisch aufgreift, wurde mit Framer Motion implementiert. Das Ergebnis ist eine sanfte Bewegung, bei der die Flagge leicht rotiert und skaliert, um eine lebendige Interaktivität zu schaffen.
 
-#### Verbesserungen an der Animations-Logik
-- **Optimierung der Dateistruktur**:  
-  Die Animationen wurden in einer dedizierten Datei organisiert, um die Übersichtlichkeit des Projekts zu gewährleisten. Tailwind-Erweiterungen wurden direkt in der `tailwind.config.js` ergänzt, um Wiederverwendbarkeit zu ermöglichen.
-- **Behebung von JSX-Syntax-Fehlern**:  
-  Ein Problem mit einem fehlerhaften `xmlns:xlink` Attribut in der SVG-Datei führte zu einem Build-Fehler. Dieses wurde entfernt, da es in React nicht unterstützt wird. Nach der Anpassung konnte die Animation erfolgreich gerendert werden.
-- **Fehlerbehebung bei rotierenden Animationen**:  
-  Rotierende Animationen, die initial nicht funktionierten, wurden überprüft und durch Anpassungen in der CSS- und Tailwind-Konfiguration aktiviert.
+- **Verbesserungen an der Animations-Logik**: 🔧  
+  - **Optimierung der Dateistruktur**: 📁 Die Animationen wurden in einer dedizierten Datei organisiert, um die Übersichtlichkeit des Projekts zu gewährleisten. Tailwind-Erweiterungen wurden direkt in der `tailwind.config.js` ergänzt, um Wiederverwendbarkeit zu ermöglichen.  
+  - **Behebung von JSX-Syntax-Fehlern**: 🐛 Ein Problem mit einem fehlerhaften `xmlns:xlink` Attribut in der SVG-Datei führte zu einem Build-Fehler. Dieses wurde entfernt, da es in React nicht unterstützt wird. Nach der Anpassung konnte die Animation erfolgreich gerendert werden.  
+  - **Fehlerbehebung bei rotierenden Animationen**: 🔄 Rotierende Animationen, die initial nicht funktionierten, wurden überprüft und durch Anpassungen in der CSS- und Tailwind-Konfiguration aktiviert.
 
-### Probleme
+### ⚠️ Probleme
+- **JSX-Syntax und SVG-Attribute**: 🛑  
+  - **Namespace-Fehler**: 🔗 Das `xmlns:xlink` Attribut in der SVG-Datei verursachte einen Build-Fehler, da JSX keine Namespace-Tags unterstützt. Der Fehler wurde behoben, indem das Attribut entfernt und die SVG angepasst wurde.
 
-#### JSX-Syntax und SVG-Attribute:
-- **Namespace-Fehler**:  
-  Das `xmlns:xlink` Attribut in der SVG-Datei verursachte einen Build-Fehler, da JSX keine Namespace-Tags unterstützt. Der Fehler wurde behoben, indem das Attribut entfernt und die SVG angepasst wurde.
+- **Animationslogik**: ⚙️  
+  - **Rotierende Animationen funktionierten nicht**: 🔄 Trotz korrekt implementierter Keyframes wurde eine rotierende Animation nicht ausgeführt. Das Problem wurde durch die Überprüfung der Tailwind-Konfiguration und die Neudefinition der Keyframes gelöst.
 
-#### Animationslogik:
-- **Rotierende Animationen funktionierten nicht**:  
-  Trotz korrekt implementierter Keyframes wurde eine rotierende Animation nicht ausgeführt. Das Problem wurde durch die Überprüfung der Tailwind-Konfiguration und die Neudefinition der Keyframes gelöst.
+- **Installation von Framer Motion**: ⚠️  
+  - **Konflikte mit Abhängigkeiten**: 🔧 Während der Installation von Framer Motion traten Abhängigkeitsprobleme auf. Diese wurden durch Löschen der `node_modules` und eine erneute Installation mit `pnpm` gelöst.
 
-#### Installation von Framer Motion:
-- **Konflikte mit Abhängigkeiten**:  
-  Während der Installation von Framer Motion traten Abhängigkeitsprobleme auf. Diese wurden durch Löschen der `node_modules` und eine erneute Installation mit `pnpm` gelöst.
-
-### Nächste Schritte
-
-- **Erweiterung der Animationen**:  
-  Weitere Framer Motion Animationen erstellen, z. B. eine Flamenco-tanzende Figur oder eine sich drehende Paella-Schale, um die spanische Thematik weiter zu betonen.
-- **Testen auf mobilen Geräten**:  
-  Die Performance der Animationen auf mobilen Geräten und in verschiedenen Browsern prüfen.
-- **Komplexere Animationen planen**:  
-  Integration von HTML5-Canvas oder SVG-Animationen für interaktivere Inhalte.
+### 🏆 Nächste Schritte
+- **Erweiterung der Animationen**: 🎭 Weitere Framer Motion Animationen erstellen, z. B. eine Flamenco-tanzende Figur oder eine sich drehende Paella-Schale, um die spanische Thematik weiter zu betonen.  
+- **Testen auf mobilen Geräten**: 📱 Die Performance der Animationen auf mobilen Geräten und in verschiedenen Browsern prüfen.  
+- **Komplexere Animationen planen**: 🖼️ Integration von HTML5-Canvas oder SVG-Animationen für interaktivere Inhalte.
 
 ---
 
-## 29.11.2006
+## 📂 29.11.2006
 
-### Tätigkeiten
+### 🔨 Tätigkeiten
+- **Pre-Loader und Landing-Page-Anpassungen**: ⏳  
+  - **Pre-Loader implementiert**: ⌛ Einen Pre-Loader zur Webseite hinzugefügt, um den Ladeprozess der Seite visuell darzustellen. Dies hilft, die Ladezeit zu überbrücken und die Benutzererfahrung zu verbessern. Die Animation des Pre-Loaders wurde mit CSS und Framer Motion realisiert, um eine sanfte Überblendung vom Pre-Loader zur Hauptseite zu gewährleisten.  
+  - **Landing-Page Design-Feinabstimmungen**: 🎨 Weiter an der Landing-Page gearbeitet, speziell an der Darstellung der Begrüßungsworte. Die Worte wie "Hello", "Bonjour", "Ciao" wurden in einem dynamischen Halbkreis angeordnet. Die Animation wurde mit Framer Motion umgesetzt, um eine sanfte Bewegung der Texte zu erzielen. Die Wörter bewegen sich in einem sanften Bogen, der sich von unten nach oben erstreckt, um den Besuchern eine interaktive Begrüßung zu bieten.  
+  - **Animationen und Benutzererfahrung**: 💻 Weitere Animationen wurden auf der Startseite eingeführt, darunter ein sanfter Fade-in-Effekt für die Begrüßung und ein leichtes Wackeln der Wörter, um die Benutzererfahrung zu verbessern. Der Effekt wurde mit der `motion.div` von Framer Motion realisiert, wodurch das Verhalten der Animationen nach dem Laden der Seite optimiert wurde.
 
-#### Pre-Loader und Landing-Page-Anpassungen
-- **Pre-Loader implementiert**:  
-  Einen Pre-Loader zur Webseite hinzugefügt, um den Ladeprozess der Seite visuell darzustellen. Dies hilft, die Ladezeit zu überbrücken und die Benutzererfahrung zu verbessern. Die Animation des Pre-Loaders wurde mit CSS und Framer Motion realisiert, um eine sanfte Überblendung vom Pre-Loader zur Hauptseite zu gewährleisten.
-  
-- **Landing-Page Design-Feinabstimmungen**:  
-  Weiter an der Landing-Page gearbeitet, speziell an der Darstellung der Begrüßungsworte. Die Worte wie "Hello", "Bonjour", "Ciao" wurden in einem dynamischen Halbkreis angeordnet. Die Animation wurde mit Framer Motion umgesetzt, um eine sanfte Bewegung der Texte zu erzielen. Die Wörter bewegen sich in einem sanften Bogen, der sich von unten nach oben erstreckt, um den Besuchern eine interaktive Begrüßung zu bieten.
+- **Fehlerbehebung**: 🔍  
+  - **Problem mit der Animation der Begrüßungsworte**: 📝 Zunächst gab es ein Problem, bei dem die Begrüßungsworte nicht richtig auf dem Bildschirm erschienen und teilweise abgeschnitten waren. Dieses Problem trat aufgrund eines falschen Skalierungsfaktors auf, der beim Rendern der Wörter durch die Animation verwendet wurde. Nachdem die Skalierung in der CSS-Datei angepasst wurde, funktionierte die Animation wie erwartet.  
+  - **Pre-Loader-Anzeige**: ⚡ Der Pre-Loader wurde nicht richtig angezeigt, wenn die Seite sehr schnell geladen wurde. Das Problem trat auf, weil der Pre-Loader in einem Container lag, der direkt nach dem Laden der Seite entfernt wurde. Um dies zu beheben, wurde ein Zustand zur Steuerung der Sichtbarkeit des Pre-Loaders hinzugefügt, sodass dieser auch bei schnellen Ladezeiten angezeigt wird.
 
-- **Animationen und Benutzererfahrung**:  
-  Weitere Animationen wurden auf der Startseite eingeführt, darunter ein sanfter Fade-in-Effekt für die Begrüßung und ein leichtes Wackeln der Wörter, um die Benutzererfahrung zu verbessern. Der Effekt wurde mit der `motion.div` von Framer Motion realisiert, wodurch das Verhalten der Animationen nach dem Laden der Seite optimiert wurde.
-
-#### Fehlerbehebung
-- **Problem mit der Animation der Begrüßungsworte**:  
-  Zunächst gab es ein Problem, bei dem die Begrüßungsworte nicht richtig auf dem Bildschirm erschienen und teilweise abgeschnitten waren. Dieses Problem trat aufgrund eines falschen Skalierungsfaktors auf, der beim Rendern der Wörter durch die Animation verwendet wurde. Nachdem die Skalierung in der CSS-Datei angepasst wurde, funktionierte die Animation wie erwartet.
-
-- **Pre-Loader-Anzeige**:  
-  Der Pre-Loader wurde nicht richtig angezeigt, wenn die Seite sehr schnell geladen wurde. Das Problem trat auf, weil der Pre-Loader in einem Container lag, der direkt nach dem Laden der Seite entfernt wurde. Um dies zu beheben, wurde ein Zustand zur Steuerung der Sichtbarkeit des Pre-Loaders hinzugefügt, sodass dieser auch bei schnellen Ladezeiten angezeigt wird.
-
-### Probleme
-
-- **Performance-Probleme mit der Animation**:  
+### ⚠️ Probleme
+- **Performance-Probleme mit der Animation**: 🐢  
   Bei der Animation der Begrüßungsworte gab es Leistungsprobleme, wenn die Seite auf älteren Geräten oder bei schwächerer Internetverbindung geladen wurde. Die Worte flogen mit einer höheren Geschwindigkeit als erwartet und verschwanden teilweise außerhalb des sichtbaren Bereichs. Die Geschwindigkeit der Animationen wurde optimiert, indem eine Verzögerung und eine sanftere Übergangszeit eingestellt wurden, um diese Probleme zu beheben.
 
-- **Pre-Loader visuelle Verzögerung**:  
+- **Pre-Loader visuelle Verzögerung**: ⏳  
   Der Pre-Loader hat auf bestimmten Geräten oder bei langsamen Ladegeschwindigkeiten einen sichtbaren Delay gezeigt, bevor er verschwand. Dieses Problem wurde durch Anpassungen in der CSS und das Hinzufügen eines kleinen Übergangs in der `motion.div`-Animation behoben.
 
-### Nächste Schritte
-
-- **Optimierung der Ladegeschwindigkeit**:  
-  Weitere Optimierungen an den Ladezeiten der Seite vornehmen, speziell den Übergang zwischen dem Pre-Loader und der Landing-Page, um sicherzustellen, dass der Pre-Loader auch bei langsameren Verbindungen korrekt und ohne Verzögerung angezeigt wird.
-  
-- **Weitere Animationen hinzufügen**:  
-  Weitere interaktive Animationen zur Startseite hinzufügen, wie z.B. ein leichtes Zoomen der Begrüßungsworte beim Hover, um das visuelle Erlebnis zu verbessern.
-
-- **Testen auf verschiedenen Geräten**:  
-  Um sicherzustellen, dass die Animationen auf verschiedenen Geräten und Bildschirmgrößen gut funktionieren, wird die Seite auf unterschiedlichen mobilen Geräten und Desktops getestet. Insbesondere die Performance auf älteren Geräten muss weiter verbessert werden.
-  
-- **Testen der Animationen in verschiedenen Browsern**:  
-  Da es zu Inkompatibilitäten bei einigen Animationen in älteren Browsern kam, wird die Funktionalität in verschiedenen Browsern getestet, um sicherzustellen, dass alle Animationen plattformübergreifend gut laufen.
+### 🏆 Nächste Schritte
+- **Optimierung der Ladegeschwindigkeit**: ⚡ Weitere Optimierungen an den Ladezeiten der Seite vornehmen, speziell den Übergang zwischen dem Pre-Loader und der Landing-Page, um sicherzustellen, dass der Pre-Loader auch bei langsameren Verbindungen korrekt und ohne Verzögerung angezeigt wird.  
+- **Weitere Animationen hinzufügen**: 🖼️ Weitere interaktive Animationen zur Startseite hinzufügen, wie z.B. ein leichtes Zoomen der Begrüßungsworte beim Hover, um das visuelle Erlebnis zu verbessern.  
+- **Testen auf verschiedenen Geräten**: 📱 Um sicherzustellen, dass die Animationen auf verschiedenen Geräten und Bildschirmgrößen gut funktionieren, wird die Seite auf unterschiedlichen mobilen Geräten und Desktops getestet. Insbesondere die Performance auf älteren Geräten muss weiter verbessert werden.  
+- **Testen der Animationen in verschiedenen Browsern**: 🌐 Da es zu Inkompatibilitäten bei einigen Animationen in älteren Browsern kam, wird die Funktionalität in verschiedenen Browsern getestet, um sicherzustellen, dass alle Animationen plattformübergreifend gut laufen.
 
 ---
 
-## 06.12.2024
+## 📂 06.12.2024
 
-### Tätigkeiten
-- **Arbeiten mit Bildern und responsivem Design**:  
+### 🔨 Tätigkeiten
+- **Arbeiten mit Bildern und responsivem Design**: 🖼️  
   - Heute lag der Fokus auf der Implementierung von Bildern mit abgerundeten Ecken, um das Design der Galerie und der Landing-Page zu verbessern. Dabei wurden sowohl große Bilder als auch Thumbnails angepasst. Die Bilder wurden mithilfe von `object-contain` eingebunden, um ihre Größe zu bewahren und das Seitenverhältnis nicht zu verzerren. Zusätzlich wurde die `rounded-lg`-Klasse verwendet, um abgerundete Ecken zu erzielen, ohne die Bildgröße zu beeinflussen.  
   - Anpassen der Bildgrößen und Container im responsiven Layout, damit die Bilder auf unterschiedlichen Bildschirmgrößen und Auflösungen korrekt angezeigt werden. Hierbei wurde sichergestellt, dass die Bilder auf mobilen Geräten gut sichtbar sind und die Ladezeiten minimiert werden.
 
-- **Anpassung der Navigation und Bildwechsel**:  
+- **Anpassung der Navigation und Bildwechsel**: 🔄  
   - Für das responsive Design wurden Buttons für die Navigation zwischen den Bildern hinzugefügt, sodass der Benutzer zwischen den Bildern vor- und zurückspringen kann. Dies wurde sowohl für Desktops als auch für mobile Geräte optimiert.  
 
-### Probleme
-- **Bildgrößen und Layout-Anpassung**:  
-  - Beim Hinzufügen der abgerundeten Ecken stieß ich auf das Problem, dass die Bilder in manchen Fällen unsauber angezeigt wurden, da die Größe der Container und die Bildskalierung nicht optimal aufeinander abgestimmt waren. Einige Bilder waren auf kleinen Geräten zu groß, was zu Layout-Problemen führte.  
+### ⚠️ Probleme
+- **Bildgrößen und Layout-Anpassung**: 🛠️  
+  Beim Hinzufügen der abgerundeten Ecken stieß ich auf das Problem, dass die Bilder in manchen Fällen unsauber angezeigt wurden, da die Größe der Container und die Bildskalierung nicht optimal aufeinander abgestimmt waren. Einige Bilder waren auf kleinen Geräten zu groß, was zu Layout-Problemen führte.  
   - Die Verwendung von `object-contain` war hilfreich, da sie das Seitenverhältnis bewahrt, aber in Kombination mit abgerundeten Ecken und verschiedenen Bildschirmgrößen mussten zusätzliche CSS-Anpassungen vorgenommen werden, um sicherzustellen, dass die Bilder immer optimal in den Container passen.
 
-- **Responsivität auf verschiedenen Geräten**:  
-  - Es gab Probleme mit der Darstellung der Bilder und deren Anordnung auf kleineren Bildschirmen, besonders bei Thumbnails. Sie wurden nicht immer richtig nebeneinander angezeigt und überlappten teilweise. Dies lag an ungenauen Werten für die Grid-Konfiguration und an einer unzureichenden Anpassung der Bildgrößen für mobile Geräte. Eine detaillierte Anpassung der `max-width`-Werte und der Grid-Layouts hat dieses Problem jedoch behoben.  
+- **Responsivität auf verschiedenen Geräten**: 📱  
+  Es gab Probleme mit der Darstellung der Bilder und deren Anordnung auf kleineren Bildschirmen, besonders bei Thumbnails. Sie wurden nicht immer richtig nebeneinander angezeigt und überlappten teilweise. Dies lag an ungenauen Werten für die Grid-Konfiguration und an einer unzureichenden Anpassung der Bildgrößen für mobile Geräte. Eine detaillierte Anpassung der `max-width`-Werte und der Grid-Layouts hat dieses Problem jedoch behoben.  
   - Beim Testen auf mobilen Geräten war das Bild bei kleinerer Bildschirmgröße oft zu groß oder zu klein, was ebenfalls eine Anpassung der `max-height` und der `object-fit`-Eigenschaften erforderte.
 
-### Nächste Schritte
-- **Optimierung der Bildgrößen**:  
-  - Weitere Tests durchführen, um sicherzustellen, dass die Bilder in allen Bildschirmgrößen und Auflösungen korrekt dargestellt werden. Insbesondere sollen `max-width` und `max-height` weiterhin flexibel angepasst werden, um die Bilder auf mobilen Geräten und Desktops gleichermaßen gut darzustellen.
-  
-- **Fehlerbehebung bei der Thumbnails-Anordnung**:  
-  - Die Darstellung der Thumbnails auf mobilen Geräten weiter optimieren, um sicherzustellen, dass sie in einem ansprechenden Layout angezeigt werden, ohne dass sie sich überlappen oder unscharf wirken.
-
-- **Testen auf weiteren Geräten**:  
-  - Weitere Tests auf verschiedenen Geräten und Browsern durchführen, um sicherzustellen, dass die responsiven Anpassungen auch auf älteren Geräten und in weniger gängigen Browsern gut funktionieren.
-
-- **Weitere Anpassungen an der Bildnavigation**:  
-  - Die Bildwechsel-Buttons weiter verfeinern, um eine bessere Benutzererfahrung zu gewährleisten, insbesondere auf mobilen Geräten. Es könnte hilfreich sein, auch die Animationen und Übergänge zu verbessern, um die Navigation zwischen den Bildern flüssiger zu gestalten.
+### 🏆 Nächste Schritte
+- **Optimierung der Bildgrößen**: 🔍 Weitere Tests durchführen, um sicherzustellen, dass die Bilder in allen Bildschirmgrößen und Auflösungen korrekt dargestellt werden. Insbesondere sollen `max-width` und `max-height` weiterhin flexibel angepasst werden, um die Bilder auf mobilen Geräten und Desktops gleichermaßen gut darzustellen.  
+- **Fehlerbehebung bei der Thumbnails-Anordnung**: 🔄 Die Darstellung der Thumbnails auf mobilen Geräten weiter optimieren, um sicherzustellen, dass sie in einem ansprechenden Layout angezeigt werden, ohne dass sie sich überlappen oder unscharf wirken.  
+- **Testen auf weiteren Geräten**: 📱 Weitere Tests auf verschiedenen Geräten und Browsern durchführen, um sicherzustellen, dass die responsiven Anpassungen auch auf älteren Geräten und in weniger gängigen Browsern gut funktionieren.  
+- **Weitere Anpassungen an der Bildnavigation**: 🔄 Die Bildwechsel-Buttons weiter verfeinern, um eine bessere Benutzererfahrung zu gewährleisten, insbesondere auf mobilen Geräten. Es könnte hilfreich sein, auch die Animationen und Übergänge zu verbessern, um die Navigation zwischen den Bildern flüssiger zu gestalten.
 
 ---
