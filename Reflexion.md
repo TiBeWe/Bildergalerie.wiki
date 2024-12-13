@@ -216,3 +216,23 @@
 - **Weitere Anpassungen an der Bildnavigation**: 🔄 Die Bildwechsel-Buttons weiter verfeinern, um eine bessere Benutzererfahrung zu gewährleisten, insbesondere auf mobilen Geräten. Es könnte hilfreich sein, auch die Animationen und Übergänge zu verbessern, um die Navigation zwischen den Bildern flüssiger zu gestalten.
 
 ---
+
+## 📂 13.12.2024
+
+### 🔨 Tätigkeiten
+- **Footer hinzugefügt und angepasst**: 🦶 Den Footer der Webseite erstellt und mit den wichtigsten Links versehen (Impressum, Datenschutz, Kontakt, Social Media). Die Struktur wurde klar und einfach gehalten, um eine gute Benutzererfahrung zu gewährleisten.
+- **Header optimiert**: 🔝 Der Header wurde aktualisiert, um die Navigation klarer und benutzerfreundlicher zu gestalten. Dies beinhaltete die Hinzufügung von Dropdown-Menüs für bestimmte Seiten und das Einfügen eines Logos.
+- **GitHub-Integration überprüft**: 🐙 Das GitHub-Repository auf Fehler und nicht synchronisierte Änderungen überprüft. Die Codebasis wurde aktualisiert, und alle Änderungen wurden erfolgreich mit dem Remote-Repository abgeglichen.
+- **CSS- und Design-Anpassungen**: 🎨 Kleinere Design-Feinabstimmungen vorgenommen, um das visuelle Erscheinungsbild zu verbessern, wie z.B. Anpassungen der Schriftarten und Button-Stile.
+
+### ⚠️ Probleme
+- **Footer-Links nicht korrekt verlinkt**: 🔗 Die Links im Footer funktionierten zunächst nicht richtig, da falsche URLs gesetzt waren. Dies wurde schnell behoben, indem die richtigen Pfade überprüft und die Links neu gesetzt wurden.
+- **Fehler beim Deploy auf GitHub Pages**: 🚧 Beim Versuch, die Änderungen auf GitHub Pages zu deployen, gab es Probleme mit der Datei-Struktur. Einige Dateien wurden nicht richtig erkannt. Nach der Bereinigung der Struktur und dem erneuten Commit war das Problem gelöst.
+- **CSS-Fehler in der mobilen Ansicht**: 📱 Einige Layout-Fehler traten auf, als die Seite auf mobilen Geräten angezeigt wurde, insbesondere bei der Größe und Anordnung des Headers und Footers. Diese wurden durch weitere Anpassungen im CSS behoben.
+
+### 🏆 Nächste Schritte
+- **Responsive Design weiter testen**: 📱 Weitere Tests auf verschiedenen Geräten durchführen, um sicherzustellen, dass der Header und Footer auf allen Bildschirmgrößen korrekt dargestellt werden.
+- **Weitere Links und Inhalte im Footer hinzufügen**: 📑 Zusätzliche nützliche Links oder Informationen, wie z.B. rechtliche Hinweise, im Footer ergänzen.
+- **Weitere Design-Optimierungen**: 🎨 Weitere Designanpassungen vornehmen, um die Benutzererfahrung weiter zu verbessern, insbesondere hinsichtlich der Lesbarkeit und Benutzerführung.
+
+---
