@@ -4,7 +4,7 @@
 
 Webseite, Scrum und Wiki zeigen.
 
-Feedback von Herr Cavuoti:
+**Feedback von Herr Cavuoti:**
 Alles gut!
 
 ---
