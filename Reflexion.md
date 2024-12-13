@@ -133,8 +133,6 @@
 
 ---
 
-# 📅 Wochenbericht
-
 ## 📂 22.11.2006
 
 ### 🔨 Tätigkeiten
