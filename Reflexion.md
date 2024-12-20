@@ -236,3 +236,20 @@
 - **Weitere Design-Optimierungen**: 🎨 Weitere Designanpassungen vornehmen, um die Benutzererfahrung weiter zu verbessern, insbesondere hinsichtlich der Lesbarkeit und Benutzerführung.
 
 ---
+## 📂 20.12.2024
+
+### 🔨 Tätigkeiten
+- **Bilder-Upload und -Verarbeitung optimiert**: 🖼️ Die Upload-Funktion für Bilder auf der Webseite wurde verbessert, um die Ladezeiten zu verkürzen und eine bessere Performance zu erzielen. Bilder werden nun automatisch in kleinere Formate konvertiert, um den Ressourcenverbrauch zu minimieren. Zudem wurde ein System zur automatischen Größenanpassung integriert, um die Qualität und das Seitenverhältnis der Bilder zu bewahren.
+- **Videos zur Galerie hinzugefügt**: 📹 Neue Videos wurden in die Galerie integriert. Ein player-basierter Ansatz wurde verwendet, um eine benutzerfreundliche und anpassbare Video-Darstellung auf allen Geräten zu ermöglichen. Es wurden mehrere Videoformate implementiert, um die Kompatibilität zu gewährleisten.
+- **Navigation optimiert**: 🔄 Die Navigation zwischen verschiedenen Sektionen der Webseite wurde durch das Hinzufügen von "Scroll-to-Top"-Buttons und einem verbesserten Menü für kleinere Bildschirme optimiert. Die Buttons erscheinen jetzt nur, wenn der Nutzer nach unten gescrollt hat, um die Benutzererfahrung zu verbessern.
+
+### ⚠️ Probleme
+- **Fehlerhafte Video-Darstellung auf mobilen Geräten**: 📱 Es gab Probleme mit der Darstellung der Videos auf mobilen Geräten, da das Format auf einigen älteren Smartphones nicht korrekt angezeigt wurde. Das Problem wurde durch die Implementierung von fallback-Formaten und einer besseren Autoplay-Logik behoben.
+- **Bildgrößenprobleme auf kleineren Geräten**: 📱 Einige Bilder in der Galerie wurden auf kleineren Geräten zu groß angezeigt und überschritten die vorgesehenen Containergrößen. Durch die Anpassung der max-width und max-height Eigenschaften konnte das Problem behoben werden.
+
+### 🏆 Nächste Schritte
+- **Optimierung der Video-Performance**: 📹 Weitere Tests durchführen, um sicherzustellen, dass die Videos auf allen Geräten flüssig abspielen, ohne die Ladegeschwindigkeit zu beeinträchtigen.
+- **Weitere Tests auf mobilen Geräten**: 📱 Die Darstellung von Bildern und Videos auf mobilen Geräten testen, insbesondere auf älteren Modellen, um sicherzustellen, dass die Seite auf allen Bildschirmgrößen korrekt dargestellt wird.
+- **Verfeinerung der Navigation**: 🔄 Weitere Anpassungen vornehmen, um die Benutzererfahrung auf verschiedenen Bildschirmgrößen zu verbessern, insbesondere bei der mobilen Navigation.
+
+---
