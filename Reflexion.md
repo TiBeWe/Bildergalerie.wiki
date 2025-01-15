@@ -253,3 +253,10 @@
 - **Verfeinerung der Navigation**: 🔄 Weitere Anpassungen vornehmen, um die Benutzererfahrung auf verschiedenen Bildschirmgrößen zu verbessern, insbesondere bei der mobilen Navigation.
 
 ---
+
+# 📂 12.01.2024
+
+## 🤒 Abwesenheit
+- **Grund**: Krankheitsbedingt abwesend.
+
+---
