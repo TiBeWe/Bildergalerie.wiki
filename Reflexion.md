@@ -254,9 +254,9 @@
 
 ---
 
-# 📂 12.01.2024
+## 📂 12.01.2025
 
-## 🤒 Abwesenheit
+### 🤒 Abwesenheit
 - **Grund**: Krankheitsbedingt abwesend.
 
 ---
