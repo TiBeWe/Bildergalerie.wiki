@@ -261,17 +261,17 @@
 
 ---
 
-# 📂 17.01.2025
+## 📂 17.01.2025
 
-## 🔨 Tätigkeiten
+### 🔨 Tätigkeiten
 
-### Header-Design verfeinert: 🖌️
+#### Header-Design verfeinert: 🖌️
 - **Anpassungen am Header vorgenommen**, um eine klare und moderne Optik zu gewährleisten:
   - **Logo optimiert**: Ein neues SVG-Logo eingebunden und mit `fill-current` angepasst, um die Farben je nach Design dynamisch steuern zu können.
   - **Navigationsmenü verbessert**: Das Menü wurde mit Dropdown-Animationen versehen, um die Benutzerfreundlichkeit zu steigern. Die Animationen wurden mit *Framer Motion* realisiert.
   - **Sticky-Funktion integriert**: Der Header bleibt nun beim Scrollen am oberen Rand haften und wurde mit einem Schatten versehen, um ihn besser vom restlichen Inhalt abzuheben.
 
-### Footer erweitert: 🦶
+#### Footer erweitert: 🦶
 - **Social-Media-Links hinzugefügt**:  
   Icons für LinkedIn, GitHub und Instagram eingebunden, mit Hover-Effekten versehen und visuell harmonisch integriert.
 - **Rechtliche Informationen ergänzt**:  
@@ -279,20 +279,20 @@
 - **Mobile Optimierung**:  
   Der Footer wurde für kleinere Geräte angepasst, indem die Icons und Texte neu positioniert wurden, um eine bessere Lesbarkeit zu gewährleisten.
 
-### GitHub Repository aufgeräumt: 📂
+#### GitHub Repository aufgeräumt: 📂
 - Überflüssige Branches gelöscht und die Struktur der Hauptbranches überarbeitet.
 - **README-Datei aktualisiert**:  
   Neue Anweisungen für das Setup und die Installation des Projekts hinzugefügt.
 - **GitHub Actions eingerichtet**:  
   Eine Pipeline hinzugefügt, die automatisch Tests und Linter-Checks bei jedem Push durchführt.
 
-### Fehlerbehebung bei Bildern: 🖼️
+#### Fehlerbehebung bei Bildern: 🖼️
 - **Ladeprobleme behoben**:  
   Einige Bilder wurden aufgrund von CORS-Fehlern nicht geladen. Dies wurde durch eine Anpassung der Header-Parameter auf dem Server gelöst.
 - **Bildgrößen optimiert**:  
   Alle Bilder wurden mit einem Optimierungstool komprimiert, um die Ladezeiten zu verkürzen.
 
-## ⚠️ Probleme
+### ⚠️ Probleme
 
 - **Dropdown-Menü in Safari**: 🌐  
   Die Dropdown-Animationen im Header funktionierten in Safari nicht korrekt. Das Problem wurde behoben, indem ein Workaround für `position: sticky` in Kombination mit `overflow: hidden` implementiert wurde.
@@ -301,7 +301,7 @@
 - **Bilder auf mobilen Geräten unscharf**: 📱  
   Einige Bilder wurden auf Geräten mit hoher Pixeldichte unscharf dargestellt. Dies wurde durch die Bereitstellung von Retina-optimierten Versionen der Bilder gelöst.
 
-## 🏆 Nächste Schritte
+### 🏆 Nächste Schritte
 
 - **SEO-Optimierungen durchführen**: 🕵️‍♀️  
   Meta-Tags und strukturierte Daten einfügen, um die Sichtbarkeit der Seite in Suchmaschinen zu verbessern.
